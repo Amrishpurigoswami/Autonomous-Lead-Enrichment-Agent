@@ -1,0 +1,126 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "company_overview": "Postman provides an API platform that streamlines the entire API lifecycle—from design and testing to monitoring and governance—enabling teams to build, share, and secure APIs faster. It also offers AI‑native tools and agent capabilities to extend API workflows.",
+    "target_audience_icp": "The platform is built for software developers, API product teams, and enterprise engineering organizations that need collaborative, secure, and scalable API development and management, including those adopting AI agents and automation.",
+    "contact_points": [
+      "accommodations@postman.com",
+      "help@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ],
+    "leadership_team": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO & Co‑founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "Co‑founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Co‑founder",
+        "linkedin_url": null
+      }
+    ],
+    "confidence_score": 0.85,
+    "pages_crawled": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/company/careers/",
+      "https://www.postman.com/company/contact-us/"
+    ],
+    "pages_failed": [],
+    "token_usage": {
+      "prompt_tokens": 6478,
+      "completion_tokens": 591,
+      "total_tokens": 7069,
+      "estimated_cost_usd": 0.001326
+    },
+    "model_used": "openai/gpt-oss-120b",
+    "error": null
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "company_overview": "Supabase provides an open-source Postgres development platform that delivers a full backend suite—including database, authentication, realtime, storage, edge functions, and vector embeddings—for building web, mobile, and AI applications. It enables developers to start projects quickly and scale them to millions of users with enterprise-grade security and compliance.",
+    "target_audience_icp": "The platform is built for developers, product teams, and innovation groups—ranging from startups to large enterprises—who need a scalable, secure, and fully managed Postgres backend for web, mobile, and AI-powered applications.",
+    "contact_points": [
+      "abuse@supabase.com",
+      "help-events@supabase.com",
+      "legal@supabase.com",
+      "privacy@supabase.com",
+      "security@supabase.com"
+    ],
+    "leadership_team": [
+      {
+        "name": "Tracy Lane",
+        "role": "General Counsel",
+        "linkedin_url": null
+      }
+    ],
+    "confidence_score": 0.8,
+    "pages_crawled": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/pricing"
+    ],
+    "pages_failed": [],
+    "token_usage": {
+      "prompt_tokens": 5438,
+      "completion_tokens": 728,
+      "total_tokens": 6166,
+      "estimated_cost_usd": 0.001253
+    },
+    "model_used": "openai/gpt-oss-120b",
+    "error": null
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "company_overview": "Vapi offers a platform that lets developers and businesses build, deploy, and manage voice AI agents, handling all telephony and infrastructure complexities. It provides enterprise‑grade features such as sub‑500 ms latency, compliance certifications, and scalability for high‑volume use cases.",
+    "target_audience_icp": "The product is built for developers and product teams creating voice AI agents, as well as enterprises and contact‑center operations that need reliable, scalable, and compliant voice automation for support, sales, and other customer‑facing interactions.",
+    "contact_points": [],
+    "leadership_team": [
+      {
+        "name": "Jason Mitura",
+        "role": "VP of Software Development",
+        "linkedin_url": null
+      }
+    ],
+    "confidence_score": 0.6,
+    "pages_crawled": [
+      "https://vapi.ai/",
+      "https://vapi.ai/sales",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/platform"
+    ],
+    "pages_failed": [
+      {
+        "url": "https://vapi.ai/about",
+        "error": "HTTP 404"
+      },
+      {
+        "url": "https://vapi.ai/company",
+        "error": "HTTP 404"
+      }
+    ],
+    "token_usage": {
+      "prompt_tokens": 4690,
+      "completion_tokens": 522,
+      "total_tokens": 5212,
+      "estimated_cost_usd": 0.001017
+    },
+    "model_used": "openai/gpt-oss-120b",
+    "error": null
+  }
+]
